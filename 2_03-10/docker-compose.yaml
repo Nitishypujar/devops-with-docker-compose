@@ -1,0 +1,9 @@
+services:
+  frontend:
+    image: nyp2006/example-frontend
+    ports:
+      - 5001:5001
+  backend:
+    image: nyp2006/example-backend
+    ports:
+      - 8080:8080
